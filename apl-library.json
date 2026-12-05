@@ -1,0 +1,20 @@
+{
+  "name": "sttable",
+  "package": "sttable",
+  "version": "1.0.0",
+  "title": "مكتبة sttable — مكتبة sttable للغة APL للغة APL",
+  "description": "مكتبة sttable للغة APL. كلمات عربية للغة APL تلف حزمة sttable.",
+  "entry": "sttable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sttable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sttable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sttable"
+}
