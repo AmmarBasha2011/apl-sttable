@@ -3,7 +3,7 @@
  "package": "sttable",
  "version": "1.0.0",
  "title": "مكتبة sttable للغة APL",
- "description": "مكتبة sttable للغة APL. كلمات عربية للغة APL تلف حزمة sttable.",
+ "description": "تحليل الجداول النصية إلى صفوف وقيم بأسماء عربية: التقسيم والاستخراج.",
  "entry": "sttable_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
